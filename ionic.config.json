@@ -1,0 +1,7 @@
+{
+  "name": "organic-living-fe",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
